@@ -1,0 +1,17 @@
+{
+  "name": "mongoose-database-management",
+  "version": "1.0.0",
+  "description": "A project to manage MongoDB database using Mongoose",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["mongoose", "mongodb", "database"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongoose": "^7.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
